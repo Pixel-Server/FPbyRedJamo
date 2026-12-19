@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "de.fightpreset.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": ["HandledScreenAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
